@@ -1,0 +1,76 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FANATIK Launcher</title>
+  <meta name="description" content="FANATIK est un launcher Minecraft Java Edition 1.8.9 orienté PvP, développé pour macOS.">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #101114;
+      color: #ffffff;
+      text-align: center;
+    }
+    main {
+      max-width: 760px;
+      margin: 100px auto;
+      padding: 30px;
+    }
+    h1 {
+      font-size: 58px;
+      letter-spacing: 8px;
+    }
+    p {
+      color: #b8bac2;
+      line-height: 1.7;
+    }
+    .tag {
+      display: inline-block;
+      margin: 6px;
+      padding: 9px 15px;
+      border: 1px solid #444750;
+      border-radius: 20px;
+      color: #ddd;
+    }
+    footer {
+      margin-top: 70px;
+      color: #777;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>FANATIK</h1>
+    <p>Un launcher Minecraft Java Edition conçu pour une expérience PvP fluide et personnalisable.</p>
+
+    <div>
+      <span class="tag">Minecraft 1.8.9</span>
+      <span class="tag">Forge</span>
+      <span class="tag">Microsoft Login</span>
+      <span class="tag">macOS</span>
+    </div>
+
+    <h2>À propos du projet</h2>
+    <p>
+      FANATIK est un projet indépendant de launcher Minecraft.
+      Il vise à proposer une interface simple, des fonctionnalités
+      orientées PvP et une expérience optimisée sur macOS.
+    </p>
+
+    <h2>Développement</h2>
+    <p>
+      Le projet est actuellement en développement et destiné à un usage
+      personnel. Cette page présente uniquement le projet et ses objectifs.
+    </p>
+
+    <footer>
+      FANATIK est un projet indépendant, non affilié à Mojang ou Microsoft.
+    </footer>
+  </main>
+</body>
+</html>
+```
